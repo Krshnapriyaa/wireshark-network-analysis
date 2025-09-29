@@ -1,12 +1,12 @@
 # Network Traffic Capture and Analysis
 
-## 📌 Objective
+##  Objective
 To capture live network traffic using Wireshark, analyze different protocols, and understand how data flows through a network.  
 Additionally, to verify connectivity to external servers using the `ping` command.
 
 ---
 
-## 🖥️ Ping Test (Connectivity Check)
+##  Ping Test (Connectivity Check)
 A ping test was performed to `google.com` using the Windows command prompt.
 
 **Results:**
@@ -24,7 +24,7 @@ A ping test was performed to `google.com` using the Windows command prompt.
 
 ---
 
-## 📂 Captured Packet Files
+##  Captured Packet Files
 
 The following `.pcapng` files were generated using Wireshark:
 
@@ -35,7 +35,7 @@ The following `.pcapng` files were generated using Wireshark:
 
 ---
 
-## 📡 Protocols Identified
+##  Protocols Identified
 
 ### 1. **ICMP**
 - Captured during the `ping google.com` test.
@@ -58,7 +58,7 @@ The following `.pcapng` files were generated using Wireshark:
 
 ---
 
-## 🔍 Key Findings
+##  Key Findings
 - The **ping test** confirmed successful ICMP communication with no packet loss.  
 - **DNS resolution** worked properly, mapping domain names to IP addresses.  
 - **TCP and HTTP traffic** showed typical client-server communication.  
@@ -66,7 +66,7 @@ The following `.pcapng` files were generated using Wireshark:
 
 ---
 
-## ✅ Outcome
+##  Outcome
 This activity provided hands-on practice with:
 - Capturing live network packets using Wireshark.  
 - Filtering and analyzing different protocols.  
@@ -74,7 +74,7 @@ This activity provided hands-on practice with:
 
 ---
 
-## 📑 Deliverables
+##  Deliverables
 - Packet capture files (`.pcapng`):  
   - `tcp.pcapng`  
   - `dns.pcapng`  
